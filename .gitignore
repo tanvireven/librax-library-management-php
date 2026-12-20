@@ -1,0 +1,14 @@
+# Production database credentials
+config/env.php
+
+# User-uploaded images (preserve directory structure via .gitkeep)
+uploads/books/*
+!uploads/books/.gitkeep
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+
+# Temporary scripts & OS/editor metadata
+test-phase1.php
+.DS_Store
+Thumbs.db
+.vscode/
